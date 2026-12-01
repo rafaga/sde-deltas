@@ -3,6 +3,16 @@
 Changes between consecutive builds of the EVE Online Static Data Export, generated from `deltas/*/manifest.json`.
 It lists tables and counts only; the values are in `deltas/<build>/delta.jsonl.gz`.
 
+## Build 3766037 (2026-12-01) - base 3754864
+
+- 6 tables changed: +1 added, -0 removed, ~45 modified, 0 schema operations
+  - `blueprints`: +0 -0 ~9
+  - `dungeons`: +0 -0 ~2
+  - `mapRegions`: +0 -0 ~1
+  - `marketGroups`: +1 -0 ~0
+  - `typeMaterials`: +0 -0 ~9
+  - `types`: +0 -0 ~24
+
 ## Build 3754864 (2026-11-27) - base 3749835
 
 - 2 tables changed: +0 added, -0 removed, ~16 modified, 0 schema operations
