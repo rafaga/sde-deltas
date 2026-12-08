@@ -3,6 +3,33 @@
 Changes between consecutive builds of the EVE Online Static Data Export, generated from `deltas/*/manifest.json`.
 It lists tables and counts only; the values are in `deltas/<build>/delta.jsonl.gz`.
 
+## Build 3798390 (2026-12-08) - base 3787317
+
+- 23 tables changed: +438 added, -1 removed, ~131 modified, 0 schema operations
+  - `blueprints`: +28 -0 ~0
+  - `characterTitles`: +1 -0 ~0
+  - `dbuffCollections`: +2 -0 ~0
+  - `dogmaAttributes`: +9 -0 ~0
+  - `dogmaEffects`: +16 -0 ~0
+  - `dungeons`: +1 -0 ~0
+  - `dynamicItemAttributes`: +0 -0 ~24
+  - `graphicMaterialSets`: +4 -1 ~1
+  - `graphics`: +3 -0 ~0
+  - `groups`: +1 -0 ~0
+  - `icons`: +13 -0 ~0
+  - `marketGroups`: +1 -0 ~1
+  - `npcCorporations`: +1 -0 ~1
+  - `skinLicenses`: +20 -0 ~0
+  - `skinMaterials`: +5 -0 ~0
+  - `skinrComponents`: +2 -0 ~0
+  - `skins`: +20 -0 ~8
+  - `systemWideEffects`: +0 -0 ~2
+  - `typeBonus`: +5 -0 ~3
+  - `typeDogma`: +89 -0 ~4
+  - `typeLists`: +1 -0 ~0
+  - `typeMaterials`: +33 -0 ~0
+  - `types`: +183 -0 ~87
+
 ## Build 3787317 (2026-12-07) - base 3772124
 
 - 2 tables changed: +0 added, -0 removed, ~8 modified, 0 schema operations
