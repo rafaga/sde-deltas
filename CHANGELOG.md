@@ -3,6 +3,14 @@
 Changes between consecutive builds of the EVE Online Static Data Export, generated from `deltas/*/manifest.json`.
 It lists tables and counts only; the values are in `deltas/<build>/delta.jsonl.gz`.
 
+## Build 3813659 (2026-12-10) - base 3798390
+
+- 4 tables changed: +0 added, -0 removed, ~21 modified, 0 schema operations
+  - `militaryCampaignObjectives`: +0 -0 ~1
+  - `typeBonus`: +0 -0 ~3
+  - `typeDogma`: +0 -0 ~4
+  - `types`: +0 -0 ~13
+
 ## Build 3798390 (2026-12-08) - base 3787317
 
 - 23 tables changed: +438 added, -1 removed, ~131 modified, 0 schema operations
