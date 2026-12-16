@@ -2,7 +2,7 @@
  "formatVersion": 1,
  "source": "https://developers.eveonline.com/static-data/tranquility",
  "firstBuild": 3031812,
- "latestBuild": 3820848,
+ "latestBuild": 3844434,
  "builds": [
   {
    "build": 3031812,
@@ -1130,6 +1130,13 @@
    "releaseDate": "2026-12-11T11:07:25Z",
    "verification": "ok",
    "deltaBytes": 9449
+  },
+  {
+   "build": 3844434,
+   "lastBuild": 3820848,
+   "releaseDate": "2026-12-15T11:07:06Z",
+   "verification": "ok",
+   "deltaBytes": 28870
   }
  ]
 }

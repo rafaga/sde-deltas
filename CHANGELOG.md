@@ -3,6 +3,23 @@
 Changes between consecutive builds of the EVE Online Static Data Export, generated from `deltas/*/manifest.json`.
 It lists tables and counts only; the values are in `deltas/<build>/delta.jsonl.gz`.
 
+## Build 3844434 (2026-12-15) - base 3820848
+
+- 13 tables changed: +0 added, -0 removed, ~462 modified, 0 schema operations
+  - `accountingEntryTypes`: +0 -0 ~1
+  - `dungeons`: +0 -0 ~6
+  - `factions`: +0 -0 ~1
+  - `groups`: +0 -0 ~2
+  - `mapConstellations`: +0 -0 ~1
+  - `marketGroups`: +0 -0 ~1
+  - `missions`: +0 -0 ~11
+  - `npcCorporationDivisions`: +0 -0 ~1
+  - `npcCorporations`: +0 -0 ~2
+  - `skinMaterials`: +0 -0 ~1
+  - `stationServices`: +0 -0 ~1
+  - `typeBonus`: +0 -0 ~4
+  - `types`: +0 -0 ~430
+
 ## Build 3820848 (2026-12-11) - base 3813659
 
 - 5 tables changed: +1 added, -0 removed, ~219 modified, 0 schema operations
